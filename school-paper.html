@@ -1,0 +1,180 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'"><title>小书包 · 仿学校卷（情境插画版）</title><style>:root{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#172a26;background:#e9efeb;line-height:1.6}*{box-sizing:border-box}body{margin:0}button,select{font:inherit}button{color:#fff;background:#215a4e;border:none;border-radius:.55rem;min-height:42px;padding:.35em .9em;cursor:pointer}select{border:1px solid #95aaa5;border-radius:.45rem;padding:.3rem;color:#15352b;background:white;min-height:42px}.bar{position:sticky;top:0;z-index:1;background:#f4faf6;border-bottom:1px solid #c4d9ce;padding:12px max(15px,calc((100% - 830px)/2));box-shadow:0 3px 12px #15352b17}.bar h1{font-size:1.25rem;margin:0}.bar small{display:block;margin-bottom:.5em;color:#405e54}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.status{font-size:.8rem;margin-top:.35em;color:#405e54}main{max-width:850px;margin:18px auto}.page{background:white;margin:0 10px 16px;padding:22px 26px 16px;box-shadow:0 3px 14px #1233;border-radius:8px;color:#111}.head{display:flex;justify-content:space-between;align-items:center;font-size:.84rem;color:#4b5d54;border-bottom:1px solid #a3b4ac;margin-bottom:10px}.name{text-align:center;font-size:1.58rem;margin:6px 0 3px}.sub{text-align:center;margin:0 0 10px;color:#4e5b55}.personal{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:.93rem;margin:9px 0 14px}.part{font-size:1.15rem;margin:12px 0 5px;padding:4px 0 4px 8px;background:#eef4ef;border-left:3px solid #54887b}.question{display:flex;gap:8px;break-inside:avoid;margin:5px 0;border-bottom:1px solid #ddd;padding:0 0 5px}.qn{font-weight:bold;min-width:1.65em}.qc{flex:1;min-width:0}.point{float:right;color:#46554e;font-size:.78em;margin-left:6px}.math-row,.formula-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 9px;margin:3px 0}.formula-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0}.math-row>span,.formula-grid>span{white-space:nowrap}.blank{display:inline-block;border-bottom:1px solid currentColor;min-width:2em;height:.98em;vertical-align:baseline}.write .blank{min-width:10em}.square,.axis span,.grid div{display:inline-grid;place-items:center;border:1px solid #777;width:1.45em;height:1.45em;margin-right:.18em;vertical-align:middle}.operator{display:inline-block;vertical-align:middle;width:1.05em;height:1.05em;border-radius:100%;border:1px solid #666;margin:0 .13em}.axis,.queue{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin:5px 0}.grid{display:grid;grid-template-columns:repeat(3,1.75em);width:max-content;border-top:1px solid #777;border-left:1px solid #777;margin:5px 0}.grid div{width:1.75em;height:1.6em;border:0;border-bottom:1px solid #777;border-right:1px solid #777;margin:0}.tokens{display:inline-flex;flex-wrap:wrap;gap:1px;vertical-align:middle}svg{stroke:#222;stroke-width:1.45;stroke-linejoin:round;fill:none;vertical-align:middle;flex:none}.cards{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}.cards>div{border:1px solid #888;padding:3px 5px;border-radius:4px;font-size:.9em}.covered{display:inline-block;vertical-align:middle;width:1.2em;height:.9em;border:1px dashed #555;background:repeating-linear-gradient(135deg,transparent,transparent 2px,#888 2px,#888 3px)}.options{display:flex;flex-wrap:wrap;gap:4px 17px;margin:1px 0}.cancel{display:inline-block;text-decoration:line-through;position:relative}.cancel:after{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid #444;transform:rotate(-10deg)}.draw-line{min-height:1.65em;border-bottom:1px dotted #999}.foot{font-size:.76rem;text-align:right;color:#4e5b55;margin-top:7px}.answer h3{margin:6px 0 2px}.answer p{margin:2px 0 8px}.paper[data-view=paper] .answer,.paper[data-view=answer] .student{display:none}@media(max-width:600px){.page{padding:14px 12px;margin:0 7px 12px}.math-row{grid-template-columns:repeat(2,minmax(0,1fr))}main{margin-top:8px}.head{font-size:.78rem}.controls button{padding:.3em .55em}.name{font-size:1.25rem}.write .blank{min-width:7em}}@page{size:A4;margin:9mm 13mm 9mm}@media print{body{background:#fff;font:10.5pt/1.43 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#111}.bar{display:none}main{width:auto;max-width:none;margin:0}.page{margin:0;padding:0;box-shadow:none;border-radius:0;break-after:page}.page:last-child{break-after:auto}.part{font-size:13pt;margin:8px 0 3px;padding:2px 0 2px 7px;background:white}.name{font-size:20pt}.head{margin-bottom:5px}.question{margin:4px 0;padding-bottom:3px}.student[data-page="3"] .question,.student[data-page="4"] .question{padding-bottom:15px;margin:8px 0}.student[data-page="3"] .write,.student[data-page="4"] .write{margin-top:6px}.math-row{grid-template-columns:repeat(4,minmax(0,1fr))}.personal{margin:4px 0 6px}svg{width:17px;height:17px}.blank{min-width:1.7em}.write .blank{min-width:10em}.foot{margin-top:4px}.options{gap:3px 18px}.draw-line{min-height:1.55em}}.scenes{display:flex;flex-wrap:wrap;gap:4px 9px;margin:3px 0}.scene-panel{display:inline-flex;gap:5px;align-items:center;border:1px solid #999;border-radius:4px;padding:2px 5px;max-width:100%;min-width:0}.scene-panel>strong{white-space:nowrap;font-size:.84em;font-weight:500}.scene-panel>span{min-width:0}.art{stroke-width:1.35;stroke-linecap:round}.art-cards>span,.boxes>div{border:1px solid #999;border-radius:4px;padding:1px 3px}.inline-queue{display:inline-flex;vertical-align:middle}.bag-tab{display:block;line-height:1;text-align:center}.bag-tab svg{width:19px;height:19px}.cancel .tokens svg{position:relative}.cancel{background:repeating-linear-gradient(135deg,#fff0 0 5px,#5551 5px 6px)}.cancel:after{transform:rotate(-6deg)}@media print{.art{width:21px;height:22px}.art-bus{width:37px}.bag-tab svg{width:14px;height:14px}.scene-panel{padding:1px 5px}.student[data-page="3"] .question,.student[data-page="4"] .question{padding-bottom:8px;margin:5px 0}}
+@media print{
+ :root,html,body{background:white;color:#111}
+ .question{display:block;position:relative;padding-left:23px;min-height:19px}
+ .qn{position:absolute;left:0;top:0}
+ .qc{display:block;padding-right:38px}
+ .point{position:absolute;right:0;top:0}
+ .scenes{display:block;margin:3px 0}
+ .scene-panel{display:inline-block;margin:0 6px 2px 0;padding:1px 5px;vertical-align:middle;white-space:nowrap}
+ .scene-panel>span,.scene-panel>strong{display:inline-block;vertical-align:middle}
+ .scene-panel>strong{margin-right:4px}
+ .tokens{display:inline-block;white-space:nowrap;vertical-align:middle}
+ .tokens svg{display:inline-block;vertical-align:middle;margin-right:1px}
+ .inline-queue{display:inline-block}
+ .cards{display:block}
+ .cards>div{display:inline-block;margin:0 4px 3px 0;vertical-align:top}
+ .student[data-page="3"] .question,.student[data-page="4"] .question{padding-bottom:8px;margin:5px 0}
+ .student[data-page="3"] .write,.student[data-page="4"] .write{margin-top:4px}
+ .student[data-page="4"] .question{padding-bottom:17px;margin:10px 0}
+ .student[data-page="4"] .art{width:26px;height:27px}
+ .student[data-page="4"] .art-bus{width:46px}.student[data-page="4"] .equation-line{min-width:8em}
+}
+.home-link{border:1px solid #95aaa5;border-radius:.45rem;padding:.4em .65em;color:#215a4e;text-decoration:none;background:white;display:inline-flex;align-items:center;min-height:42px}</style></head><body><header class="bar"><h1>小书包 · 仿学校卷</h1><small>一年级上册 · 10 以内 · 情境插画版 · 直接生成，可打印</small><div class="controls"><a class="home-link" href="./">返回小书包</a><label>难度 <select id="level"><option value="standard">标准</option><option value="extension">提高</option></select></label><button type="button" id="make">生成新卷</button><button type="button" id="view">看答案</button><button type="button" id="print">打印当前页组</button></div><div id="status" class="status" aria-live="polite"></div></header><main id="paper" class="paper" data-view="paper"></main><script>(function engine(){
+  const nums=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+  const pt=[17,34,8,24,17], names=['算一算','填一填','选一选','列式计算','解决问题'];
+  const sign=(a,b)=>a===b?'＝':a>b?'＞':'＜';
+  const b='<span class="blank"></span>', eq='＝'+b, sq='<span class="square"></span>';
+  const answerLine='<span class="blank equation-line"></span>';
+  const expression=(a,o,d)=>`${a}${o}${d}`;
+  const shapes={circle:'<circle cx="10" cy="10" r="7"/>',square:'<rect x="3" y="3" width="14" height="14" rx="2"/>',diamond:'<path d="M10 2L18 10L10 18L2 10Z"/>',triangle:'<path d="M10 2L18 17H2Z"/>',leaf:'<path d="M4 16C0 4 12 1 18 2c0 8-6 16-14 14M4 16l9-9"/>',star:'<path d="M10 1l2.6 5.7 6.2.8-4.6 4.4 1.1 6.1-5.3-3-5.3 3 1.1-6.1-4.6-4.4 6.2-.8z"/>'};
+  const arts={
+    tree:'<path fill="#ddedde" d="M15 26H8Q3 25 5 20Q1 15 8 12Q7 5 14 6Q20 0 24 7Q31 7 30 13Q36 17 31 22Q31 27 22 26Z"/><path fill="#f2e2cf" d="M15 26V34H22V26M17 26V21L12 17M20 26V20L25 15"/><path d="M5 34H29"/>',
+    child:'<path fill="#e5edf7" d="M12 16Q17 13 22 16L28 22L25 25L22 22L22 28H12V22L8 25L5 22Z"/><path d="M13 28L11 34H15L17 29L20 34H24L22 28"/><circle fill="#fff" cx="17" cy="9" r="6"/><path d="M11 8Q13 1 19 3Q23 4 23 8Q19 8 16 6Q13 8 11 8M15 10h.3m3.4 0h.3"/>',
+    child2:'<path fill="#f6e4d8" d="M12 16Q17 13 22 16L28 22L25 25L22 22L25 28H9L12 22L8 25L5 22Z"/><path d="M12 28V34H16V28M18 28V34H22V28"/><circle fill="#fff" cx="17" cy="9" r="6"/><path fill="#dfd2c6" d="M11 8Q13 1 19 3Q23 4 23 8Q19 8 16 6Q13 8 11 8Z"/><path d="M11 9Q7 11 8 16L12 13M23 9Q27 11 26 16L22 13M15 10h.3m3.4 0h.3"/>',
+    apple:'<path fill="#f7ddd6" d="M17 11C10 6 4 12 7 22Q11 32 17 27Q23 32 27 22C30 12 24 6 17 11Z"/><path d="M17 11Q19 6 16 3M18 8Q20 3 25 4Q24 9 18 8"/>',
+    pear:'<path fill="#ebefce" d="M17 10C13 10 13 16 10 19C2 29 15 33 17 29C19 33 32 29 24 19C21 16 21 10 17 10Z"/><path d="M17 10Q15 5 19 3M18 8Q20 3 26 5Q23 10 18 8"/>',
+    boat:'<path fill="#dfeaf3" d="M3 20H31L25 29H9Z"/><path fill="#f9edd1" d="M10 20L17 8L24 20Z"/><path d="M4 32q4-3 8 0q4 3 8 0q4-3 8 0"/>',
+    pencil:'<path fill="#faeacb" d="M6 23L23 6L29 12L12 29L4 31Z"/><path d="M20 9L26 15M6 23L12 29M5 28l2 2M10 25L22 13"/>',
+    book:'<path fill="#e0ebf5" d="M3 8Q12 5 17 10Q23 5 31 8V27Q23 24 17 29Q11 24 3 27Z"/><path d="M17 10v19M7 13q3-1 6 1M7 17q3-1 6 1M21 14q3-2 6-1M21 18q3-2 6-1"/>',
+    flower:'<path d="M17 15v17M17 29q-7 0-8-7q6 0 8 7M17 26q6 0 8-6q-7 0-8 6"/><path fill="#f4e1eb" d="M15 9Q11 2 17 2Q23 2 19 9Q26 4 27 10Q28 16 21 14Q24 21 19 22Q15 22 17 16Q11 22 8 17Q5 13 13 12Q6 9 10 5Q13 3 15 9Z"/><circle fill="#f8efd2" cx="17" cy="12" r="3"/>',
+    paper:'<path fill="#f5e5f0" d="M8 5H23L28 10V29H8Z"/><path d="M23 5v5h5M12 15h12m-12 5h12m-12 5h8"/>',
+    bag:'<path fill="#f1ebd8" d="M7 9L26 9L30 31H3Z"/><path d="M12 12V8Q12 3 17 3Q22 3 22 8V12M9 15h16"/>',
+    bus:'<path fill="#faeccb" d="M3 11Q3 7 7 7H47Q52 7 54 12L58 22V28H3Z"/><path fill="#e3edf6" d="M7 11H16V20H7ZM20 11H29V20H20ZM33 11H42V20H33ZM46 11H49L53 20H46Z"/><circle fill="white" cx="13" cy="28" r="4"/><circle fill="white" cx="48" cy="28" r="4"/>'
+  };
+  const labels={tree:'树',child:'小朋友',child2:'小朋友',apple:'苹果',pear:'梨',boat:'纸船',pencil:'铅笔',book:'图书',flower:'花',paper:'彩纸',bag:'纸袋',bus:'公交车'};
+  const pic=(type)=>shapes[type]? `<svg stroke="#222" stroke-width="1.45" fill="none" viewBox="0 0 20 20" width="21" height="21" aria-hidden="true">${shapes[type]}</svg>`:
+    `<svg stroke="#242424" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none" class="art art-${type}" viewBox="0 0 ${type==='bus'?'61 36':'34 36'}" width="${type==='bus'?50:27}" height="28" aria-hidden="true">${arts[type]}</svg>`;
+  const set=(n,type)=>`<span class="tokens" role="img" data-kind="${type}" data-count="${n}" aria-label="${n}个${labels[type]||'图形'}">${pic(type).repeat(n)}</span>`;
+  const crossed=(n,type)=>set(n,type).replaceAll('</svg>','<path stroke="#181818" stroke-width="2.2" d="M3 31L31 5"/></svg>');
+  const panel=(caption,body)=>`<span class="scene-panel"><strong>${caption}</strong><span>${body}</span></span>`;
+  const panels=(...items)=>`<div class="scenes">${items.join('')}</div>`;
+  const tile=(k)=>k?pic(k):'';
+  const expressions=(list)=>`<div class="math-row">${list.map(z=>`<span>${z}</span>`).join('')}</div>`;
+  const comp=(choices,answer)=>choices.indexOf(answer)+1;
+  function rng(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296;};}
+  function paper(seed,level='standard'){
+    const random=rng(seed), integer=(a,z)=>a+Math.floor(random()*(z-a+1));
+    const shuffle=a=>{const r=[...a];for(let i=r.length-1;i>0;i--){const j=integer(0,i);[r[i],r[j]]=[r[j],r[i]];}return r;};
+    const pick=a=>a[integer(0,a.length-1)];
+    const sets=names.map(()=>[]), q=(s,html,ans,score=ans.length)=>sets[s].push({html,ans,score});
+    const hard=level==='extension';
+    const plus=[],minus=[],chains=[];
+    for(let x=0;x<=10;x++)for(let y=0;y<=10;y++){
+      if(x+y<=10)plus.push([x,'＋',y,x+y]);
+      if(x>=y)minus.push([x,'－',y,x-y]);
+      if(x&&y)for(let z=1;z<=9;z++) {
+        if(x+y+z<=10)chains.push([`${x}＋${y}＋${z}`,x+y+z]);
+        if(x>=y&&x-y+z<=10)chains.push([`${x}－${y}＋${z}`,x-y+z]);
+        if(x-y-z>=0)chains.push([`${x}－${y}－${z}`,x-y-z]);
+        if(x+y<=10&&x+y>=z)chains.push([`${x}＋${y}－${z}`,x+y-z]);
+      }
+    }
+    const chainCount=hard?8:6, direct=[...shuffle(plus).slice(0,(18-chainCount)/2),...shuffle(minus).slice(0,(18-chainCount)/2)].map(([x,o,y,v])=>[expression(x,o,y),v]);
+    direct.push(...shuffle(chains).slice(0,chainCount));
+    const dr=shuffle(direct);
+    q(0,`直接写得数。${expressions(dr.map(([x])=>x+eq))}`,dr.map(x=>x[1]),9);
+    const cmp=[];const seen=new Set();
+    for(const sg of shuffle(['＞','＞','＜','＜','＝','＝','＞','＜'])){
+      while(true){
+        const a=pick([...plus,...minus]), d=pick([...plus,...minus]);
+        const t1=expression(a[0],a[1],a[2]), t2=hard||random()<.65?expression(d[0],d[1],d[2]):String(d[3]);
+        const key=t1+'○'+t2;
+        if(sign(a[3],d[3])===sg&&t1!==t2&&!seen.has(key)){seen.add(key);cmp.push([key,sg]);break;}
+      }
+    }
+    q(0,`在圆圈里填「＞」「＜」或「＝」。${expressions(cmp.map(x=>x[0].replace('○','<span class="operator"></span>')))}`,cmp.map(x=>x[1]),4);
+    const ops=shuffle([...plus,...minus].filter(a=>a[2]!==0));
+    const chosen=[...ops.filter(a=>a[1]==='＋').slice(0,4),...ops.filter(a=>a[1]==='－').slice(0,4)];
+    const op=shuffle(chosen);
+    q(0,`在圆圈里填「＋」或「－」。${expressions(op.map(([x,o,y,v])=>`${x}<span class="operator"></span>${y}＝${v}`))}`,op.map(x=>x[1]),4);
+    const hidden=shuffle(nums(0,10)).slice(0,6).sort((x,y)=>x-y);
+    q(1,`把数轴上的 6 个空格补完整。<div class="axis">${nums(0,10).map(i=>`<span>${hidden.includes(i)?'':i}</span>`).join('')}<b>→</b></div>`,hidden);
+    const n=integer(3,7),total=integer(5,9),part=integer(1,total-2);
+    q(1,`${n} 的前一个数是 ${b}，后一个数是 ${b}。${total} 可以分成 ${part} 和 ${b}；${part} 与 ${total-part} 合起来是 ${b}。`,[n-1,n+1,total-part,total]);
+    const ids=shuffle(nums(2,7)).slice(0,4), counts=ids.map(x=>integer(1,x-1)), mark=['apple','pencil','book','flower'];
+    q(1,`每张卡的左上角是物品总数。遮住了几个？<div class="cards">${ids.map((x,i)=>`<div><b>${x}</b> ${set(counts[i],mark[i])}<span class="covered" aria-label="遮挡区"></span><br>藏了 ${b} 个</div>`).join('')}</div>`,ids.map((x,i)=>x-counts[i]));
+    const seq=shuffle(['tree','apple','pencil','book','flower','bag']), lookup={...labels,circle:'圆形',square:'正方形',diamond:'菱形',triangle:'三角形',star:'星形',leaf:'叶子'};
+    const idx=integer(1,4), idx2=integer(1,4);
+    q(1,`看小朋友做的图画卡：<div class="queue art-cards">${seq.map(x=>`<span>${pic(x)}</span>`).join('')}</div>一共有 ${b} 张卡。从左数第 ${idx+1} 张画的是 ${b}；从右数第 ${6-idx2} 张画的是 ${b}；画树的是从右数第 ${b} 张。`,[6,lookup[seq[idx]],lookup[seq[idx2]],6-seq.indexOf('tree')]);
+    const swaps=Boolean(integer(0,1)), core=swaps?'diamond':'star', near=swaps?'star':'diamond';
+    q(1,`在网格中按顺序画图：① 在 ${lookup[core]} 的上方一格画圆。② 在它的左边一格画三角。③ 在它的右边一格画正方形。④ 在 ${lookup[near]} 的左边一格画叶子。⑤ 在 ${lookup[near]} 的右边一格画圆。<div class="grid">${['','','','',core,'','',near,''].map(x=>`<div>${tile(x)}</div>`).join('')}</div>`,['第1行第2格：圆','第2行第1格：三角','第2行第3格：正方形','第3行第1格：叶子','第3行第3格：圆']);
+    const draw=integer(4,7);
+    q(1,`画一画。<div>示例：${set(draw,'square')}</div><div class="draw-line">① 画同样多的圆：</div><div class="draw-line">② 画比正方形少 2 个的三角：</div><div class="draw-line">③ 画比正方形多 1 个的星形：</div>`,[draw,draw-2,draw+1]);
+    const left=integer(3,6),right=left+2;
+    q(1,`两队小朋友要人数一样多。${panels(panel('甲队',set(left,'child')),panel('乙队',set(right,'child2')))}只给甲队加人，要加 ${b} 人。只从乙队减人，要减 ${b} 人。从乙队调 ${b} 人去甲队，两队就各有 ${b} 人。`,[2,2,1,left+1]);
+    const groups=shuffle(nums(1,5)), k=integer(0,4),j=integer(0,4);
+    q(1,`这 5 只纸袋里装着苹果：<div class="cards boxes">${groups.map(x=>`<div><span class="bag-tab">${pic('bag')}</span>${set(x,'apple')}</div>`).join('')}</div>从左数第 ${k+1} 袋有 ${b} 个。从右数第 ${5-j} 袋有 ${b} 个。有 5 个的是从左数第 ${b} 袋，有 1 个的是从右数第 ${b} 袋。`,[groups[k],groups[j],groups.indexOf(5)+1,5-groups.indexOf(1)]);
+    function select(html, items, answer){
+      const c=shuffle(items);
+      if(new Set(c).size!==3||!c.includes(answer))throw Error('options');
+      q(2,`${html}<div class="options">${c.map((x,i)=>`<span>${['A','B','C'][i]}．${x}</span>`).join('')}</div>`,[['A','B','C'][comp(c,answer)-1]],1);
+    }
+    const cn=integer(3,8), v=integer(2,4), v2=v+integer(1,v===4?1:2), rr=integer(2,6);
+    select(`哪个数比 ${cn} 多 1？`,[cn-1,cn,cn+1],cn+1);
+    select(`不直接算得数，哪个算式一定比 ${v}＋${v2} 大？`,[`${v}＋${v2+1}`,`${v}＋${v2-1}`,`${v-1}＋${v2}`],`${v}＋${v2+1}`);
+    select(`图里哪种水果更多？${panels(panel('苹果',set(v,'apple')),panel('梨',set(v2,'pear')))}`,['苹果多','一样多','梨多'],'梨多');
+    select(`摆了一排物品：<span class="queue inline-queue">${pic('bag')}${pic('pencil')}${pic('book')}${pic('flower')}</span>从右数第 2 个是什么？`,['铅笔','图书','花'],'图书');
+    select(`图书角原有 ${rr+2} 本书，借走 2 本。用哪个算式求还剩几本？`,[`${rr+2}＋2`,`${rr+2}－2`,`2＋${rr}`],`${rr+2}－2`);
+    const sum=integer(6,10); select(`两个数合起来是 ${sum}，其中一个数是 3，另一个是几？`,[sum-3,sum-2,sum-4],sum-3);
+    const ranks=integer(2,4);select(`小雨前面有 ${ranks-1} 人。从前往后数，她排第几？`,[ranks-1,ranks,ranks+1],ranks);
+    const turn=integer(2,6);select(`哪种分法可以把 ${2*turn>10?10:2*turn} 张贴纸分得一样多？`,(()=>{const x=Math.min(5,turn);return [`${x} 张和 ${x} 张`,`${x-1} 张和 ${x+1} 张`,`${x-2} 张和 ${x+2} 张`];})(),`${Math.min(5,turn)} 张和 ${Math.min(5,turn)} 张`);
+    const f=(a,d)=>[`${a}＋${d}＝${a+d}`,`${d}＋${a}＝${a+d}`,`${a+d}－${a}＝${d}`,`${a+d}－${d}＝${a}`];
+    const distinct=plus.filter(([a,o,d])=>a>0&&d>a);
+    const [a1,o1,a2,c1]=pick(distinct), [a3,o3,a4,c2]=pick(distinct.filter(z=>z[3]!==c1));
+    const four=()=>`<div class="formula-grid">${Array.from({length:4},()=>`<span>${sq}${sq}${sq}＝${sq}</span>`).join('')}</div>`;
+    q(3,`看两篮水果，写两道加法和两道减法。${panels(panel('苹果',set(a1,'apple')),panel('梨',set(a2,'pear')))}${four()}`,f(a1,a2),8);
+    q(3,`用 ${shuffle([a3,a4,c2]).join('、')} 写两道加法和两道减法。${four()}`,f(a3,a4),8);
+    const h=integer(2,4),i=integer(1,3),w=integer(1,2);
+    const picts=[
+      [`两排小树，一共有几棵？${panels(panel('第一排',set(h,'tree')),panel('第二排',set(i,'tree')))}`,`${h}＋${i}＝${h+i}`],
+      [`图书角的书，借走的画了斜线，还剩几本？${panels(panel('书架',`${set(h,'book')} ${crossed(i,'book')}`))}`,`${h+i}－${i}＝${h}`],
+      [`三处花坛一共开了几朵花？${panels(panel('左边',set(h,'flower')),panel('中间',set(i,'flower')),panel('右边',set(w,'flower')))}`,`${h}＋${i}＋${w}＝${h+i+w}`],
+      [`原来有这些彩纸，先送 ${i} 张，再送 ${w} 张，还剩几张？${panels(panel('原有',set(h+i+w,'paper')))}`,`${h+i+w}－${i}－${w}＝${h}`],
+    ];
+    picts.forEach(([t,a])=>q(3,`${t}<div class="write">算式：${b}</div>`,[a],2));
+    const pa=integer(2,4),pb=integer(1,4),t1=integer(5,8),tg=integer(1,3),m=integer(2,5),totalp=integer(7,10),p1=integer(1,3),p2=integer(1,2),bus=integer(4,7),ff=integer(2,3),on=integer(1,ff-1),supply=integer(6,9),u1=integer(1,2),u2=integer(1,2);
+    q(4,`看图数纸船。${panels(panel('小禾',set(pa,'boat')),panel('小青',set(pb,'boat')))}小禾和小青各折了几只？合起来是几只？请填数并列式。<div>小禾 ${b} 只，小青 ${b} 只。 算式：${answerLine}。</div>`,[pa,pb,`${pa}＋${pb}＝${pa+pb}（只）`],5);
+    q(4,`美术桌原有 ${t1} 支铅笔，画了斜线的已经借出。还剩几支？${panels(panel('美术桌',`${set(t1-tg,'pencil')} ${crossed(tg,'pencil')}`))}<div>算式：${answerLine}</div>`,[`${t1}－${tg}＝${t1-tg}（支）`],2);
+    q(4,`小岚有这些苹果。小池说：“我的苹果和你一样多。”两人一共有几个苹果？${panels(panel('小岚',set(m,'apple')))}<div>算式：${answerLine}</div>`,[`${m}＋${m}＝${m*2}（个）`],2);
+    q(4,`有 ${totalp} 个小朋友玩捉迷藏。图上是能看到的小朋友，其余都藏在树后。${panels(panel('树左边',set(p1,'child')),panel('大树',pic('tree')),panel('树右边',set(p2,'child2')))}树后藏了几个小朋友？ 算式：${answerLine}`, [ `${totalp}－${p1}－${p2}＝${totalp-p1-p2}（人）` ],2);
+    q(4,`公交车上原有 ${bus} 人。到站后的上下车情况如下。${panels(panel('公交车',pic('bus')),panel('下车',set(ff,'child')),panel('上车',set(on,'child2')))}① 现在的人数比原来（多 / 少）？② 现在有几人？ 算式：${answerLine}`,['少',`${bus}－${ff}＋${on}＝${bus-ff+on}（人）`],3);
+    q(4,`手工课原有这些彩纸，第一次用 ${u1} 张，第二次用 ${u2} 张。${panels(panel('原有',set(supply,'paper')))}① 一共用几张？ 算式：${answerLine}　② 还剩几张？ 算式：${answerLine}`, [
+      `${u1}＋${u2}＝${u1+u2}（张）`,`${supply}－${u1+u2}＝${supply-u1-u2}（张）`
+    ],3);
+    validate(sets);
+    return sets;
+  }
+  function validate(s){
+    if(s.length!==5||s.some((q,i)=>q.reduce((a,e)=>a+e.score,0)!==pt[i]))throw Error('score');
+    const expected=[3,8,8,6,6], answers=[34,34,8,12,10];
+    if(s.some((q,i)=>q.length!==expected[i]||q.reduce((a,e)=>a+e.ans.length,0)!==answers[i])) throw Error('count');
+    if(s.some(q=>q.some(e=>e.ans.some(a=>a==null||(typeof a==='number'&&!(a>=0&&a<=10))))))throw Error('range');
+    return true;
+  }
+  globalThis.SchoolPaper={paper,validate,names,pt};
+})();</script><script>(function ui(){
+ const root=document.querySelector('#paper'), status=document.querySelector('#status'),toggle=document.querySelector('#view'), sel=document.querySelector('#level');
+ let seed=20261204, level='standard', view='paper';
+ const labels=SchoolPaper.names, pt=SchoolPaper.pt;
+ const titles=['一','二','三','四','五'];
+ function section(s,items,from=0,end=items.length,continued=false){
+   return `<h2 class="part">${titles[s]}、${labels[s]}${continued?'（续）':''} <b>｜${pt[s]} 分</b></h2>`+items.slice(from,end).map((q,i)=>`<div class="question"><span class="qn">${i+from+1}.</span><div class="qc"><span class="point">${q.score} 分</span>${q.html}</div></div>`).join('');
+ }
+ function pg(n,content){return `<section class="page student" data-page="${n}"><div class="head"><span>小书包 · 仿学校卷</span><span>10 以内 · ${level==='standard'?'标准':'提高'}</span></div>${content}<footer class="foot">第 ${n} 页，共 4 页</footer></section>`;}
+ function answer(s){
+ return `<section class="page answer"><h2 class="name">参考答案</h2><p class="sub">卷号 ${seed}  ·  题目与孩子作答页分开</p>${s.map((qs,k)=>`<h3>${titles[k]}、${labels[k]}</h3><p>${qs.map((q,i)=>`<b>${i+1}.</b> ${q.ans.join('、')}`).join('　')}</p>`).join('')}<small>看图列式、应用题：数学含义和结果正确的等价算式也可以。画图题按数量与位置评分。</small></section>`;
+ }
+ function render(){
+  const s=SchoolPaper.paper(seed,level);
+  root.dataset.view=view;
+  root.innerHTML=pg(1,`<h2 class="name">一年级上册数学综合练习</h2><div class="personal"><span>姓名 <span class="blank"></span></span><span>班级 <span class="blank"></span></span><span>日期 <span class="blank"></span></span><span>成绩 <span class="blank"></span> / 100</span></div>${section(0,s[0])}${section(1,s[1],0,4)}`)+pg(2,section(1,s[1],4,8,true)+section(2,s[2],0,4))+pg(3,section(2,s[2],4,8,true)+section(3,s[3]))+pg(4,section(4,s[4]))+answer(s);
+  toggle.textContent=view==='paper'?'看答案':'返回试卷';
+  status.textContent=`卷号 ${seed} · 100 分 · ${view==='paper'?'学生卷（4 页）':'教师答案页'}`;
+ }
+ document.querySelector('#make').onclick=()=>{level=sel.value;seed=(seed+104729)>>>0;view='paper';render();window.scrollTo(0,0);};
+ sel.onchange=()=>{level=sel.value;view='paper';render();};
+ toggle.onclick=()=>{view=view==='paper'?'answer':'paper';render();window.scrollTo(0,0);};
+ document.querySelector('#print').onclick=()=>window.print();
+ render();
+})();</script></body></html>

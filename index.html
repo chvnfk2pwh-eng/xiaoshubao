@@ -20,7 +20,12 @@ async function open_(pw){
   const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:b(P.i)},k,b(P.c));
   return new TextDecoder().decode(pt);
 }
-function show(html){document.open();document.write(html);document.close()}
+const schoolPaperLauncher = '<a id="xsb-school-paper-launcher" href="./school-paper.html" target="_blank" rel="noopener" style="position:fixed;z-index:800;right:max(8px,env(safe-area-inset-right));top:54%;padding:9px 10px;color:#204539;background:#f5fbf6;border:1px solid #99b2a3;border-radius:12px;text-decoration:none;font:700 14px/1.3 system-ui,sans-serif;box-shadow:0 2px 7px #0002">仿学校卷</a>';
+function show(html){
+  const bodyEnd=html.toLowerCase().lastIndexOf('</body>');
+  const enhanced=bodyEnd<0 ? html+schoolPaperLauncher : html.slice(0,bodyEnd)+schoolPaperLauncher+html.slice(bodyEnd);
+  document.open();document.write(enhanced);document.close();
+}
 const f=document.getElementById("f"),err=document.getElementById("err");
 (async()=>{let saved=null;try{saved=localStorage.getItem("xsb-pw")}catch(e){}
   if(saved){try{show(await open_(saved));return}catch(e){try{localStorage.removeItem("xsb-pw")}catch(_){}}}
