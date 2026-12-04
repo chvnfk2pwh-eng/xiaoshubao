@@ -20,7 +20,7 @@
  .student[data-page="4"] .art{width:26px;height:27px}
  .student[data-page="4"] .art-bus{width:46px}.student[data-page="4"] .equation-line{min-width:8em}
 }
-.home-link{border:1px solid #95aaa5;border-radius:.45rem;padding:.4em .65em;color:#215a4e;text-decoration:none;background:white;display:inline-flex;align-items:center;min-height:42px}</style></head><body><header class="bar"><h1>小书包 · 仿学校卷</h1><small>一年级上册 · 10 以内 · 情境插画版 · 直接生成，可打印</small><div class="controls"><a class="home-link" href="./">返回小书包</a><label>难度 <select id="level"><option value="standard">标准</option><option value="extension">提高</option></select></label><button type="button" id="make">生成新卷</button><button type="button" id="view">看答案</button><button type="button" id="print">打印当前页组</button></div><div id="status" class="status" aria-live="polite"></div></header><main id="paper" class="paper" data-view="paper"></main><script>(function engine(){
+.home-link{border:1px solid #95aaa5;border-radius:.45rem;padding:.4em .65em;color:#215a4e;text-decoration:none;background:white;display:inline-flex;align-items:center;min-height:42px}</style></head><body><header class="bar"><h1>小书包 · 仿学校卷</h1><small>情境插画版 · 直接生成，可打印</small><div class="controls"><a class="home-link" href="./">返回小书包</a><label>年级 <select id="grade" aria-describedby="grade-scope"></select></label><label>难度 <select id="level"><option value="standard">标准</option><option value="extension">提高</option></select></label><button type="button" id="make">生成新卷</button><button type="button" id="view">看答案</button><button type="button" id="print">打印当前页组</button></div><div class="status" id="grade-scope"></div><div id="status" class="status" aria-live="polite"></div></header><main id="paper" class="paper" data-view="paper"></main><script>(function engine(){
   const nums=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
   const pt=[17,34,8,24,17], names=['算一算','填一填','选一选','列式计算','解决问题'];
   const sign=(a,b)=>a===b?'＝':a>b?'＞':'＜';
@@ -156,23 +156,40 @@
 })();</script><script>(function ui(){
  const root=document.querySelector('#paper'), status=document.querySelector('#status'),toggle=document.querySelector('#view'), sel=document.querySelector('#level');
  let seed=20261204, level='standard', view='paper';
- const labels=SchoolPaper.names, pt=SchoolPaper.pt;
+ // New grades register their own syllabus and engine; never reuse grade-one content for an unsupported grade.
+ const catalog = {
+   '1': {label:'一年级上册', display:'一年级上册', scope:'第 1–2 单元 · 10 以内', shortScope:'10 以内', title:'一年级上册数学综合练习', engine:SchoolPaper},
+   '2': {label:'二年级', engine:null},
+   '3': {label:'三年级', engine:null}
+ };
+ const gradeSelect=document.querySelector('#grade'), gradeScope=document.querySelector('#grade-scope');
+ gradeSelect.innerHTML=Object.entries(catalog).map(([id,g])=>`<option value="${id}"${g.engine?'':' disabled'}>${g.label}${g.engine?'':'（待开放）'}</option>`).join('');
+ let activeGrade='1';
+ const grade=()=>catalog[activeGrade];
  const titles=['一','二','三','四','五'];
  function section(s,items,from=0,end=items.length,continued=false){
+   const {names:labels,pt}=grade().engine;
    return `<h2 class="part">${titles[s]}、${labels[s]}${continued?'（续）':''} <b>｜${pt[s]} 分</b></h2>`+items.slice(from,end).map((q,i)=>`<div class="question"><span class="qn">${i+from+1}.</span><div class="qc"><span class="point">${q.score} 分</span>${q.html}</div></div>`).join('');
  }
- function pg(n,content){return `<section class="page student" data-page="${n}"><div class="head"><span>小书包 · 仿学校卷</span><span>10 以内 · ${level==='standard'?'标准':'提高'}</span></div>${content}<footer class="foot">第 ${n} 页，共 4 页</footer></section>`;}
+ function pg(n,content){return `<section class="page student" data-page="${n}"><div class="head"><span>小书包 · 仿学校卷</span><span>${grade().shortScope} · ${level==='standard'?'标准':'提高'}</span></div>${content}<footer class="foot">第 ${n} 页，共 4 页</footer></section>`;}
  function answer(s){
+ const labels=grade().engine.names;
  return `<section class="page answer"><h2 class="name">参考答案</h2><p class="sub">卷号 ${seed}  ·  题目与孩子作答页分开</p>${s.map((qs,k)=>`<h3>${titles[k]}、${labels[k]}</h3><p>${qs.map((q,i)=>`<b>${i+1}.</b> ${q.ans.join('、')}`).join('　')}</p>`).join('')}<small>看图列式、应用题：数学含义和结果正确的等价算式也可以。画图题按数量与位置评分。</small></section>`;
  }
  function render(){
-  const s=SchoolPaper.paper(seed,level);
+  const s=grade().engine.paper(seed,level);
+  gradeScope.textContent=grade().display+' · '+grade().scope+'。仿学校卷单独组卷，不沿用上一页的单元和难度勾选。';
   root.dataset.view=view;
-  root.innerHTML=pg(1,`<h2 class="name">一年级上册数学综合练习</h2><div class="personal"><span>姓名 <span class="blank"></span></span><span>班级 <span class="blank"></span></span><span>日期 <span class="blank"></span></span><span>成绩 <span class="blank"></span> / 100</span></div>${section(0,s[0])}${section(1,s[1],0,4)}`)+pg(2,section(1,s[1],4,8,true)+section(2,s[2],0,4))+pg(3,section(2,s[2],4,8,true)+section(3,s[3]))+pg(4,section(4,s[4]))+answer(s);
+  root.innerHTML=pg(1,`<h2 class="name">${grade().title}</h2><div class="personal"><span>姓名 <span class="blank"></span></span><span>班级 <span class="blank"></span></span><span>日期 <span class="blank"></span></span><span>成绩 <span class="blank"></span> / 100</span></div>${section(0,s[0])}${section(1,s[1],0,4)}`)+pg(2,section(1,s[1],4,8,true)+section(2,s[2],0,4))+pg(3,section(2,s[2],4,8,true)+section(3,s[3]))+pg(4,section(4,s[4]))+answer(s);
   toggle.textContent=view==='paper'?'看答案':'返回试卷';
   status.textContent=`卷号 ${seed} · 100 分 · ${view==='paper'?'学生卷（4 页）':'教师答案页'}`;
  }
  document.querySelector('#make').onclick=()=>{level=sel.value;seed=(seed+104729)>>>0;view='paper';render();window.scrollTo(0,0);};
+ gradeSelect.onchange=()=>{
+   const id=gradeSelect.value;
+   if(!Object.hasOwn(catalog,id)||!catalog[id].engine){gradeSelect.value=activeGrade;return;}
+   activeGrade=id;view='paper';render();
+ };
  sel.onchange=()=>{level=sel.value;view='paper';render();};
  toggle.onclick=()=>{view=view==='paper'?'answer':'paper';render();window.scrollTo(0,0);};
  document.querySelector('#print').onclick=()=>window.print();
